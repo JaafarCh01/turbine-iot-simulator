@@ -1,0 +1,121 @@
+2025-08-07 13:31:09,982 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-07 13:31:10,002 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-07 13:31:11,368 - utils.turbine_client - WARNING - HTTP 405 for /iot/public/sensor-data: {
+    "message": "The GET method is not supported for route api/iot/public/sensor-data. Supported methods: POST.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\MethodNotAllowedHttpExce
+2025-08-07 13:31:11,415 - utils.turbine_client - WARNING - HTTP 405 for /iot/public/sensor-data: {
+    "message": "The GET method is not supported for route api/iot/public/sensor-data. Supported methods: POST.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\MethodNotAllowedHttpExce
+2025-08-07 13:31:11,463 - utils.turbine_client - WARNING - HTTP 405 for /iot/public/sensor-data: {
+    "message": "The GET method is not supported for route api/iot/public/sensor-data. Supported methods: POST.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\MethodNotAllowedHttpExce
+2025-08-07 13:31:11,465 - utils.turbine_client - WARNING - ❌ Laravel API is not accessible
+2025-08-07 13:33:12,387 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-07 13:33:12,408 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-07 13:33:13,024 - utils.turbine_client - WARNING - HTTP 422 for /iot/public/sensor-data: {"status":"error","message":"Validation failed","errors":{"turbine_id":["The turbine id field must be a valid UUID."]}}
+2025-08-07 13:33:13,077 - utils.turbine_client - WARNING - HTTP 422 for /iot/public/sensor-data: {"status":"error","message":"Validation failed","errors":{"turbine_id":["The turbine id field must be a valid UUID."]}}
+2025-08-07 13:33:13,140 - utils.turbine_client - WARNING - HTTP 422 for /iot/public/sensor-data: {"status":"error","message":"Validation failed","errors":{"turbine_id":["The turbine id field must be a valid UUID."]}}
+2025-08-07 13:33:13,208 - utils.turbine_client - WARNING - HTTP 404 for /: {
+    "message": "The route api could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbine/turbine
+2025-08-07 13:33:13,240 - utils.turbine_client - WARNING - HTTP 404 for /: {
+    "message": "The route api could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbine/turbine
+2025-08-07 13:33:13,279 - utils.turbine_client - WARNING - HTTP 404 for /: {
+    "message": "The route api could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbine/turbine
+2025-08-07 13:33:13,280 - utils.turbine_client - WARNING - ❌ Laravel API is not accessible
+2025-08-07 13:36:02,263 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-07 13:36:02,279 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-07 13:36:02,583 - utils.turbine_client - INFO - ✅ Laravel API is accessible (validation working)
+2025-08-07 13:36:02,585 - utils.turbine_client - INFO - Fetching turbines from Laravel API...
+2025-08-07 13:36:02,646 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:02,713 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:02,761 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:02,835 - utils.turbine_client - WARNING - Authentication required for /v1/turbines
+2025-08-07 13:36:02,835 - utils.turbine_client - WARNING - Could not fetch turbines from API, generating mock turbines...
+2025-08-07 13:36:03,688 - utils.turbine_client - INFO - Generated 8 mock turbines
+2025-08-07 13:36:03,689 - simulators.sensor_generator - INFO - Registered turbine Turbine Cook-Johnson 488 (03f2f384-98c0-442b-b06f-3ecdaf05c587) at coastal location
+2025-08-07 13:36:03,689 - simulators.sensor_generator - INFO - Registered turbine Turbine Vazquez-Smith 103 (c49ccd45-df0a-4a34-a99a-89682f81d900) at mountain location
+2025-08-07 13:36:03,689 - simulators.sensor_generator - INFO - Registered turbine Turbine Weaver Group 741 (826f6c25-be3b-4569-8504-c1ba3d4ed705) at inland location
+2025-08-07 13:36:03,690 - simulators.sensor_generator - INFO - Registered turbine Turbine Knapp, Calderon and Mclaughlin 240 (62f042f5-7fb4-4533-98cb-38b33a9a7960) at desert location
+2025-08-07 13:36:03,690 - simulators.sensor_generator - INFO - Registered turbine Turbine Ford and Sons 176 (7d1c290c-8469-48cc-9b8f-1756eb73e249) at coastal location
+2025-08-07 13:36:03,690 - simulators.sensor_generator - INFO - Registered turbine Turbine Harding, Jones and Villarreal 253 (79e75837-97dd-4498-b2bc-2f72769c15ce) at inland location
+2025-08-07 13:36:03,690 - simulators.sensor_generator - INFO - Registered turbine Turbine Wang, Morse and Johnson 537 (712ae1f7-14e5-484a-a83e-1fe916a3bf83) at inland location
+2025-08-07 13:36:03,690 - simulators.sensor_generator - INFO - Registered turbine Turbine Hall-Silva 225 (7bf9d84d-7ffa-44d6-8820-24abdc3b229e) at coastal location
+2025-08-07 13:36:30,826 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-07 13:36:30,834 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-07 13:36:30,897 - utils.turbine_client - INFO - ✅ Laravel API is accessible (validation working)
+2025-08-07 13:36:30,902 - utils.turbine_client - INFO - Fetching turbines from Laravel API...
+2025-08-07 13:36:30,928 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:30,953 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:30,987 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-07 13:36:31,025 - utils.turbine_client - WARNING - Authentication required for /v1/turbines
+2025-08-07 13:36:31,025 - utils.turbine_client - WARNING - Could not fetch turbines from API, generating mock turbines...
+2025-08-07 13:36:31,327 - utils.turbine_client - INFO - Generated 8 mock turbines
+2025-08-07 13:36:31,328 - simulators.sensor_generator - INFO - Registered turbine Turbine Jacobs-Hall 268 (81a5553a-e312-4c90-866c-c37c2ed2b8fe) at coastal location
+2025-08-07 13:36:31,328 - simulators.sensor_generator - INFO - Registered turbine Turbine Anderson-Taylor 975 (a4d00703-8f54-4e4e-8299-7a44ae87b9b8) at mountain location
+2025-08-07 13:36:31,328 - simulators.sensor_generator - INFO - Registered turbine Turbine Roth Inc 686 (634eac2c-833e-4ab1-83b9-2ab5cd429ba2) at inland location
+2025-08-07 13:36:31,328 - simulators.sensor_generator - INFO - Registered turbine Turbine Hansen and Sons 227 (ca4958a5-69ea-40a2-b2f6-20589b0c4884) at desert location
+2025-08-07 13:36:31,329 - simulators.sensor_generator - INFO - Registered turbine Turbine Robles, Anderson and Edwards 630 (5fed68bd-3d6d-4d9d-b63e-d692ee86c11a) at coastal location
+2025-08-07 13:36:31,329 - simulators.sensor_generator - INFO - Registered turbine Turbine Melton-Simmons 886 (97709e8d-4e31-42b1-9b6f-8bc871cb7573) at inland location
+2025-08-07 13:36:31,329 - simulators.sensor_generator - INFO - Registered turbine Turbine Sparks-Hart 257 (d5636aae-3490-4edb-92b2-ff7ea3385e9c) at inland location
+2025-08-07 13:36:31,330 - simulators.sensor_generator - INFO - Registered turbine Turbine Smith LLC 829 (d3cd1fc5-6048-41f5-a9c2-7776c74e33de) at coastal location
+2025-08-07 13:36:31,392 - __main__ - INFO - Sent batch of 5 readings - 0 successful
+2025-08-07 13:36:31,919 - __main__ - INFO - Sent batch of 3 readings - 0 successful
+2025-08-14 14:27:31,967 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-14 14:27:32,038 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-14 14:27:32,129 - utils.turbine_client - WARNING - Connection error (attempt 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/iot/public/sensor-data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x12369d640>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-14 14:27:33,138 - utils.turbine_client - WARNING - Connection error (attempt 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/iot/public/sensor-data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x12369d730>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-14 14:27:35,147 - utils.turbine_client - WARNING - Connection error (attempt 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/iot/public/sensor-data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x12369da30>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-14 14:27:35,148 - utils.turbine_client - WARNING - ❌ Laravel API is not accessible
+2025-08-14 14:28:14,633 - simulators.sensor_generator - INFO - SensorDataGenerator initialized
+2025-08-14 14:28:14,651 - utils.turbine_client - INFO - Testing connection to Laravel API...
+2025-08-14 14:28:16,405 - utils.turbine_client - INFO - ✅ Laravel API is accessible (validation working)
+2025-08-14 14:28:16,406 - utils.turbine_client - INFO - Fetching turbines from Laravel API...
+2025-08-14 14:28:16,526 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-14 14:28:16,591 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-14 14:28:16,653 - utils.turbine_client - WARNING - HTTP 404 for /turbines: {
+    "message": "The route api/turbines could not be found.",
+    "exception": "Symfony\\Component\\HttpKernel\\Exception\\NotFoundHttpException",
+    "file": "/Users/jaafarcherkaoui/Documents/Turbin
+2025-08-14 14:28:16,725 - utils.turbine_client - WARNING - Authentication required for /v1/turbines
+2025-08-14 14:28:16,726 - utils.turbine_client - WARNING - Could not fetch turbines from API, generating mock turbines...
+2025-08-14 14:28:17,557 - utils.turbine_client - INFO - Generated 8 mock turbines
+2025-08-14 14:28:17,557 - simulators.sensor_generator - INFO - Registered turbine Turbine Johnson, Jenkins and Evans 880 (d5e98c27-2045-4e76-b358-39b7de71cc09) at coastal location
+2025-08-14 14:28:17,558 - simulators.sensor_generator - INFO - Registered turbine Turbine Gutierrez PLC 502 (97dfc9a9-e801-4868-a416-a618b2ed967b) at mountain location
+2025-08-14 14:28:17,558 - simulators.sensor_generator - INFO - Registered turbine Turbine Johnson, Hart and Dudley 722 (40666cb3-7f91-43b2-93ee-b760b9efdbbc) at inland location
+2025-08-14 14:28:17,559 - simulators.sensor_generator - INFO - Registered turbine Turbine Smith-Cox 372 (bc3a0d9a-b222-4b39-ad51-72e655514e71) at desert location
+2025-08-14 14:28:17,559 - simulators.sensor_generator - INFO - Registered turbine Turbine Cooper, Marks and Flores 995 (632f81b9-7868-4d90-b787-da3250eaf7ec) at coastal location
+2025-08-14 14:28:17,561 - simulators.sensor_generator - INFO - Registered turbine Turbine Craig-Coleman 411 (b222cc97-0db0-4254-87c2-389f5735a796) at inland location
+2025-08-14 14:28:17,561 - simulators.sensor_generator - INFO - Registered turbine Turbine Garza, Johnson and Moore 573 (ef3c6667-a7e7-4bf0-838d-fba2ad12de0f) at inland location
+2025-08-14 14:28:17,561 - simulators.sensor_generator - INFO - Registered turbine Turbine Wilson-Fowler 509 (fe7f7d3c-b6cc-4027-8f79-8aa54757bf5f) at coastal location
+2025-08-14 14:28:17,679 - __main__ - INFO - Sent batch of 5 readings - 0 successful
+2025-08-14 14:28:18,268 - __main__ - INFO - Sent batch of 3 readings - 0 successful
